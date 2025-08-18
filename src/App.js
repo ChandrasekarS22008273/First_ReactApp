@@ -1,6 +1,7 @@
 import { useState } from "react";
 import "./styles.css";
 
+//You can import the below content from a seperate file in ReactJs(Component - a core concept in react)
 const content = [
   [
     "React is extremely popular",
